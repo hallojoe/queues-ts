@@ -1,0 +1,110 @@
+{
+  "name": "@casko/queues",
+  "version": "1.0.0",
+  "description": "A collection of queue implementations.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./queues": {
+      "types": "./dist/queues/index.d.ts",
+      "import": "./dist/queues/index.js"
+    },
+    "./queues/queue": {
+      "types": "./dist/queues/queue.d.ts",
+      "import": "./dist/queues/queue.js"
+    },
+    "./queues/deque": {
+      "types": "./dist/queues/deque.d.ts",
+      "import": "./dist/queues/deque.js"
+    },
+    "./queues/priority-queue": {
+      "types": "./dist/queues/priority-queue.d.ts",
+      "import": "./dist/queues/priority-queue.js"
+    },
+    "./queues/stable-priority-queue": {
+      "types": "./dist/queues/stable-priority-queue.d.ts",
+      "import": "./dist/queues/stable-priority-queue.js"
+    },
+    "./queues/delay-queue": {
+      "types": "./dist/queues/delay-queue.d.ts",
+      "import": "./dist/queues/delay-queue.js"
+    },
+    "./queues/ring-buffer": {
+      "types": "./dist/queues/ring-buffer.d.ts",
+      "import": "./dist/queues/ring-buffer.js"
+    },
+    "./queues/work-queue": {
+      "types": "./dist/queues/work-queue.d.ts",
+      "import": "./dist/queues/work-queue.js"
+    },
+    "./queues/multi-queue": {
+      "types": "./dist/queues/multi-queue.d.ts",
+      "import": "./dist/queues/multi-queue.js"
+    },
+    "./queues/rotation": {
+      "types": "./dist/queues/rotation.d.ts",
+      "import": "./dist/queues/rotation.js"
+    },
+    "./queues/async-queue": {
+      "types": "./dist/queues/async-queue.d.ts",
+      "import": "./dist/queues/async-queue.js"
+    },
+    "./queues/bounded-queue": {
+      "types": "./dist/queues/bounded-queue.d.ts",
+      "import": "./dist/queues/bounded-queue.js"
+    },
+    "./data-structures": {
+      "types": "./dist/data-structures/index.d.ts",
+      "import": "./dist/data-structures/index.js"
+    },
+    "./data-structures/stack": {
+      "types": "./dist/data-structures/stack.d.ts",
+      "import": "./dist/data-structures/stack.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "prebuild": "npm run clean",
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepack": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hallojoe/queues-ts.git"
+  },
+  "keywords": [
+    "queue",
+    "deque",
+    "priority-queue",
+    "async-queue",
+    "bounded-queue",
+    "data-structures",
+    "typescript"
+  ],
+  "author": "casper korsgaard",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/hallojoe/queues-ts/issues"
+  },
+  "homepage": "https://github.com/hallojoe/queues-ts#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  }
+}
